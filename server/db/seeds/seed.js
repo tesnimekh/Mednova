@@ -12,121 +12,124 @@ const YEARS = [
   '4th Year',
   '5th Year',
   '6th Year',
-  'Résidanat - Biologie',
-  'Résidanat - Médecine',
-  'Résidanat - Chirurgie'
+  'Résidanat'
 ];
 
+// Format: [yearName, track (nullable), moduleName, icon]
 const MODULES = [
   // 1st Year
-  ['1st Year', 'Anatomy', '🫀'],
-  ['1st Year', 'Embryology', '👶'],
-  ['1st Year', 'Histology', '🔬'],
-  ['1st Year', 'Cytology', '🧫'],
-  ['1st Year', 'Biochemistry', '🧪'],
-  ['1st Year', 'Physiology', '💓'],
-  ['1st Year', 'Biophysics', '🩻'],
-  ['1st Year', 'Biostatistics', '📊'],
-  ['1st Year', 'Chemistry', '⚗️'],
-  ['1st Year', 'First Aid', '🚑'],
-  ['1st Year', 'SSH', '⏳'],
-  ['1st Year', 'Computer Science', '💻'],
-  ['1st Year', 'TD/TP Sheets', '📄'],
+  ['1st Year', null, 'Anatomy', '🫀'],
+  ['1st Year', null, 'Embryology', '👶'],
+  ['1st Year', null, 'Histology', '🔬'],
+  ['1st Year', null, 'Cytology', '🧫'],
+  ['1st Year', null, 'Biochemistry', '🧪'],
+  ['1st Year', null, 'Physiology', '💓'],
+  ['1st Year', null, 'Biophysics', '🩻'],
+  ['1st Year', null, 'Biostatistics', '📊'],
+  ['1st Year', null, 'Chemistry', '⚗️'],
+  ['1st Year', null, 'First Aid', '🚑'],
+  ['1st Year', null, 'SSH', '⏳'],
+  ['1st Year', null, 'Computer Science', '💻'],
+  ['1st Year', null, 'TD/TP Sheets', '📄'],
   // 2nd Year
-  ['2nd Year', 'Génétique', '🧬'],
-  ['2nd Year', 'Immunologie', '🛡️'],
-  ['2nd Year', 'Unité 1 – Appareil Cardio-Respiratoire', '❤️🫁'],
-  ['2nd Year', 'Unité 2 – Appareil Digestif', '🍽️'],
-  ['2nd Year', 'Unité 3 – Appareil Urinaire', '💧'],
-  ['2nd Year', 'Unité 4 – Appareil Endocrino-Génital', '🦋'],
-  ['2nd Year', 'Unité 5 – Appareil Neuro-sensoriel', '🧠'],
+  ['2nd Year', null, 'Génétique', '🧬'],
+  ['2nd Year', null, 'Immunologie', '🛡️'],
+  ['2nd Year', null, 'Unité 1 – Appareil Cardio-Respiratoire', '❤️🫁'],
+  ['2nd Year', null, 'Unité 2 – Appareil Digestif', '🍽️'],
+  ['2nd Year', null, 'Unité 3 – Appareil Urinaire', '💧'],
+  ['2nd Year', null, 'Unité 4 – Appareil Endocrino-Génital', '🦋'],
+  ['2nd Year', null, 'Unité 5 – Appareil Neuro-sensoriel', '🧠'],
   // 3rd Year
-  ['3rd Year', 'Anapath (Anatomie pathologique)', '🔬'],
-  ['3rd Year', 'Immuno (Immunologie)', '🛡️'],
-  ['3rd Year', 'Microbio (Microbiologie)', '🦠'],
-  ['3rd Year', 'Parasito (Parasitologie)', '🪱'],
-  ['3rd Year', 'Pharmaco (Pharmacologie)', '💊'],
-  ['3rd Year', 'U1 / Cardio-Respiratoire', '🫁'],
-  ['3rd Year', 'U2 / Neuro-Sensoriel', '🧠'],
-  ['3rd Year', 'U3 / Endocrino-Génital', '🦋'],
-  ['3rd Year', 'U4 / Digestif', '🍽️'],
+  ['3rd Year', null, 'Anapath (Anatomie pathologique)', '🔬'],
+  ['3rd Year', null, 'Immuno (Immunologie)', '🛡️'],
+  ['3rd Year', null, 'Microbio (Microbiologie)', '🦠'],
+  ['3rd Year', null, 'Parasito (Parasitologie)', '🪱'],
+  ['3rd Year', null, 'Pharmaco (Pharmacologie)', '💊'],
+  ['3rd Year', null, 'U1 / Cardio-Respiratoire', '🫁'],
+  ['3rd Year', null, 'U2 / Neuro-Sensoriel', '🧠'],
+  ['3rd Year', null, 'U3 / Endocrino-Génital', '🦋'],
+  ['3rd Year', null, 'U4 / Digestif', '🍽️'],
   // 4th Year
-  ['4th Year', 'GASTROLOGY', '🍽️'],
-  ['4th Year', 'PNEUMOLOGY', '🫁'],
-  ['4th Year', 'NEUROLOGY', '🧠'],
-  ['4th Year', 'CARDIOLOGY', '❤️'],
-  ['4th Year', 'INFECTIOLOGY', '🦠'],
-  ['4th Year', 'HEMATO-ONCOLOGY', '🩸'],
+  ['4th Year', null, 'GASTROLOGY', '🍽️'],
+  ['4th Year', null, 'PNEUMOLOGY', '🫁'],
+  ['4th Year', null, 'NEUROLOGY', '🧠'],
+  ['4th Year', null, 'CARDIOLOGY', '❤️'],
+  ['4th Year', null, 'INFECTIOLOGY', '🦠'],
+  ['4th Year', null, 'HEMATO-ONCOLOGY', '🩸'],
   // 5th Year
-  ['5th Year', 'PEDIATRICS', '👶'],
-  ['5th Year', 'GYNECOLOGY', '🤰'],
-  ['5th Year', 'TRAUMATOLOGY', '🦴'],
-  ['5th Year', 'ENDOCRINOLOGY', '🦋'],
-  ['5th Year', 'MENTAL HEALTH', '🧠'],
-  ['5th Year', 'UROLOGY', '🚻'],
+  ['5th Year', null, 'PEDIATRICS', '👶'],
+  ['5th Year', null, 'GYNECOLOGY', '🤰'],
+  ['5th Year', null, 'TRAUMATOLOGY', '🦴'],
+  ['5th Year', null, 'ENDOCRINOLOGY', '🦋'],
+  ['5th Year', null, 'MENTAL HEALTH', '🧠'],
+  ['5th Year', null, 'UROLOGY', '🚻'],
   // 6th Year
-  ['6th Year', "Médecine d'urgence", '🚑'],
-  ['6th Year', 'Médecine du travail', '🏭'],
-  ['6th Year', 'Médecine légale', '⚖️'],
-  ['6th Year', 'Épidémiologie', '📈'],
-  ['6th Year', 'Dermatologie', '🧴'],
-  ['6th Year', 'ORL', '👂'],
-  ['6th Year', 'Ophtalmologie', '👁️'],
-  ['6th Year', 'Maladies systémiques', '🦋'],
+  ['6th Year', null, "Médecine d'urgence", '🚑'],
+  ['6th Year', null, 'Médecine du travail', '🏭'],
+  ['6th Year', null, 'Médecine légale', '⚖️'],
+  ['6th Year', null, 'Épidémiologie', '📈'],
+  ['6th Year', null, 'Dermatologie', '🧴'],
+  ['6th Year', null, 'ORL', '👂'],
+  ['6th Year', null, 'Ophtalmologie', '👁️'],
+  ['6th Year', null, 'Maladies systémiques', '🦋'],
   // Résidanat - Biologie
-  ['Résidanat - Biologie', 'Anatomie pathologique', '🔬'],
-  ['Résidanat - Biologie', 'Cytologie', '🧫'],
-  ['Résidanat - Biologie', 'Génétique', '🧬'],
-  ['Résidanat - Biologie', 'Physiologie rénale', '💧'],
-  ['Résidanat - Biologie', 'Biochimie', '🧪'],
-  ['Résidanat - Biologie', 'Embryologie', '👶'],
-  ['Résidanat - Biologie', 'Appareil cardiovasculaire', '❤️'],
-  ['Résidanat - Biologie', 'Physiologie respiratoire', '🫁'],
-  ['Résidanat - Biologie', 'Endocrinologie', '🦋'],
-  ['Résidanat - Biologie', 'Appareil digestif', '🍽️'],
-  ['Résidanat - Biologie', 'Appareil génital', '🚻'],
-  ['Résidanat - Biologie', 'Hémobiologie', '🩸'],
-  ['Résidanat - Biologie', 'Immunologie', '🛡️'],
-  ['Résidanat - Biologie', 'Microbiologie', '🦠'],
-  ['Résidanat - Biologie', 'Neurophysiologie', '🧠'],
-  ['Résidanat - Biologie', 'Tissus musculaires', '💪'],
-  ['Résidanat - Biologie', 'Radiologie', '🩻'],
+  ['Résidanat', 'Biologie', 'Anatomie pathologique', '🔬'],
+  ['Résidanat', 'Biologie', 'Cytologie', '🧫'],
+  ['Résidanat', 'Biologie', 'Génétique', '🧬'],
+  ['Résidanat', 'Biologie', 'Physiologie rénale', '💧'],
+  ['Résidanat', 'Biologie', 'Biochimie', '🧪'],
+  ['Résidanat', 'Biologie', 'Embryologie', '👶'],
+  ['Résidanat', 'Biologie', 'Appareil cardiovasculaire', '❤️'],
+  ['Résidanat', 'Biologie', 'Physiologie respiratoire', '🫁'],
+  ['Résidanat', 'Biologie', 'Endocrinologie', '🦋'],
+  ['Résidanat', 'Biologie', 'Appareil digestif', '🍽️'],
+  ['Résidanat', 'Biologie', 'Appareil génital', '🚻'],
+  ['Résidanat', 'Biologie', 'Hémobiologie', '🩸'],
+  ['Résidanat', 'Biologie', 'Immunologie', '🛡️'],
+  ['Résidanat', 'Biologie', 'Microbiologie', '🦠'],
+  ['Résidanat', 'Biologie', 'Neurophysiologie', '🧠'],
+  ['Résidanat', 'Biologie', 'Tissus musculaires', '💪'],
+  ['Résidanat', 'Biologie', 'Radiologie', '🩻'],
   // Résidanat - Médecine
-  ['Résidanat - Médecine', 'Cardiologie', '❤️'],
-  ['Résidanat - Médecine', 'Dermatologie', '🧴'],
-  ['Résidanat - Médecine', 'Endocrinologie', '🦋'],
-  ['Résidanat - Médecine', 'Gastro-entérologie (Médecine)', '🍽️'],
-  ['Résidanat - Médecine', 'Gastro-entérologie (Chirurgie)', '🔪'],
-  ['Résidanat - Médecine', 'Hématologie', '🩸'],
-  ['Résidanat - Médecine', 'Infectiologie', '🦠'],
-  ['Résidanat - Médecine', 'Maladies systémiques', '🦋'],
-  ['Résidanat - Médecine', 'Rhumatologie', '🦴'],
-  ['Résidanat - Médecine', 'Néphrologie', '💧'],
-  ['Résidanat - Médecine', 'Neurologie', '🧠'],
-  ['Résidanat - Médecine', 'Pédiatrie', '👶'],
-  ['Résidanat - Médecine', 'Pneumologie', '🫁'],
-  ['Résidanat - Médecine', 'Psychiatrie', '🧠'],
-  ['Résidanat - Médecine', "Médecine d'urgence", '🚑'],
-  ['Résidanat - Médecine', 'Thérapeutique', '💊'],
-  ['Résidanat - Médecine', 'Médecine légale', '⚖️'],
-  ['Résidanat - Médecine', 'Médecine du travail', '🏭'],
-  ['Résidanat - Médecine', 'Épidémiologie', '📈'],
+  ['Résidanat', 'Médecine', 'Cardiologie', '❤️'],
+  ['Résidanat', 'Médecine', 'Dermatologie', '🧴'],
+  ['Résidanat', 'Médecine', 'Endocrinologie', '🦋'],
+  ['Résidanat', 'Médecine', 'Gastro-entérologie (Médecine)', '🍽️'],
+  ['Résidanat', 'Médecine', 'Gastro-entérologie (Chirurgie)', '🔪'],
+  ['Résidanat', 'Médecine', 'Hématologie', '🩸'],
+  ['Résidanat', 'Médecine', 'Infectiologie', '🦠'],
+  ['Résidanat', 'Médecine', 'Maladies systémiques', '🦋'],
+  ['Résidanat', 'Médecine', 'Rhumatologie', '🦴'],
+  ['Résidanat', 'Médecine', 'Néphrologie', '💧'],
+  ['Résidanat', 'Médecine', 'Neurologie', '🧠'],
+  ['Résidanat', 'Médecine', 'Pédiatrie', '👶'],
+  ['Résidanat', 'Médecine', 'Pneumologie', '🫁'],
+  ['Résidanat', 'Médecine', 'Psychiatrie', '🧠'],
+  ['Résidanat', 'Médecine', "Médecine d'urgence", '🚑'],
+  ['Résidanat', 'Médecine', 'Thérapeutique', '💊'],
+  ['Résidanat', 'Médecine', 'Médecine légale', '⚖️'],
+  ['Résidanat', 'Médecine', 'Médecine du travail', '🏭'],
+  ['Résidanat', 'Médecine', 'Épidémiologie', '📈'],
   // Résidanat - Chirurgie
-  ['Résidanat - Chirurgie', 'CCI', '🏥'],
-  ['Résidanat - Chirurgie', 'Gynécologie', '🤰'],
-  ['Résidanat - Chirurgie', 'Neurochirurgie', '🧠'],
-  ['Résidanat - Chirurgie', 'Ophtalmologie', '👁️'],
-  ['Résidanat - Chirurgie', 'ORL', '👂'],
-  ['Résidanat - Chirurgie', 'Traumatologie', '🦴'],
-  ['Résidanat - Chirurgie', 'Urologie', '🚻']
+  ['Résidanat', 'Chirurgie', 'CCI', '🏥'],
+  ['Résidanat', 'Chirurgie', 'Gynécologie', '🤰'],
+  ['Résidanat', 'Chirurgie', 'Neurochirurgie', '🧠'],
+  ['Résidanat', 'Chirurgie', 'Ophtalmologie', '👁️'],
+  ['Résidanat', 'Chirurgie', 'ORL', '👂'],
+  ['Résidanat', 'Chirurgie', 'Traumatologie', '🦴'],
+  ['Résidanat', 'Chirurgie', 'Urologie', '🚻']
 ];
 
 export async function runSeed() {
+  if (process.env.NODE_ENV === 'production') {
+    throw new Error('Refusing to run dev seed with default passwords in production.');
+  }
+
   const client = await pool.connect();
   try {
     await client.query('BEGIN');
 
-    // 1. Seed academic years
+    // 1. Seed academic years (7 rows: 1st–6th Year + unified Résidanat)
     for (let i = 0; i < YEARS.length; i++) {
       await client.query(
         `INSERT INTO years (name, display_order)
@@ -139,17 +142,17 @@ export async function runSeed() {
     const yearsRes = await client.query('SELECT id, name FROM years;');
     const yearMap = new Map(yearsRes.rows.map((r) => [r.name, r.id]));
 
-    // 2. Seed all 92 modules
-    for (const [yearName, modName, icon] of MODULES) {
+    // 2. Seed all 92 modules with track support for Résidanat
+    for (const [yearName, track, modName, icon] of MODULES) {
       await client.query(
-        `INSERT INTO modules (year_id, name, icon)
-         VALUES ($1, $2, $3)
-         ON CONFLICT (year_id, name) DO NOTHING;`,
-        [yearMap.get(yearName), modName, icon]
+        `INSERT INTO modules (year_id, track, name, icon)
+         VALUES ($1, $2, $3, $4)
+         ON CONFLICT (year_id, COALESCE(track, ''), name) DO NOTHING;`,
+        [yearMap.get(yearName), track, modName, icon]
       );
     }
 
-    // 3. Seed 1 admin + 2 test student users
+    // 3. Seed 1 admin + 2 test student users (email_verified removed in 002)
     const adminEmail = process.env.ADMIN_EMAIL || 'admin@mednova.local';
     const adminPass = process.env.ADMIN_PASSWORD || 'ChangeMe123!';
     const adminHash = await bcrypt.hash(adminPass, 10);
@@ -157,17 +160,17 @@ export async function runSeed() {
     const firstYearId = yearMap.get('1st Year');
 
     await client.query(
-      `INSERT INTO users (name, email, password_hash, year_id, role, status, email_verified)
-       VALUES ($1, $2, $3, $4, 'admin', 'approved', TRUE)
+      `INSERT INTO users (name, email, password_hash, year_id, role, status)
+       VALUES ($1, $2, $3, $4, 'admin', 'approved')
        ON CONFLICT (email) DO NOTHING;`,
       ['Mednova Admin', adminEmail, adminHash, firstYearId]
     );
 
     await client.query(
-      `INSERT INTO users (name, email, password_hash, year_id, role, status, email_verified)
+      `INSERT INTO users (name, email, password_hash, year_id, role, status)
        VALUES
-         ('Test Student 1', 'student1@mednova.local', $1, $2, 'student', 'approved', TRUE),
-         ('Test Student 2', 'student2@mednova.local', $1, $2, 'student', 'pending', TRUE)
+         ('Test Student 1', 'student1@mednova.local', $1, $2, 'student', 'approved'),
+         ('Test Student 2', 'student2@mednova.local', $1, $2, 'student', 'pending')
        ON CONFLICT (email) DO NOTHING;`,
       [studentHash, firstYearId]
     );
@@ -201,14 +204,14 @@ export async function runSeed() {
         const firstLectureId = lecRes.rows[0].id;
 
         await client.query(
-          `INSERT INTO course_materials (lecture_id, title, pdf_url)
-           VALUES ($1, 'Lecture 1 Slides (Sample)', '/uploads/sample-anatomy-intro.pdf');`,
+          `INSERT INTO course_materials (lecture_id, title, pdf_url, page_count, kind)
+           VALUES ($1, 'Lecture 1 Slides (Sample)', '/uploads/sample-anatomy-intro.pdf', 24, 'course_pdf');`,
           [firstLectureId]
         );
 
         const srcRes = await client.query(
-          `INSERT INTO sources (module_id, lecture_id, name, mode, question_count)
-           VALUES ($1, $2, 'Anatomy Intro Sample QCM', 'quiz', 1)
+          `INSERT INTO sources (module_id, lecture_id, name, mode, question_count, duration_minutes, description)
+           VALUES ($1, $2, 'Anatomy Intro Sample QCM', 'quiz', 1, 5, 'Starter sample quiz for 1st Year Anatomy.')
            RETURNING id;`,
           [anatomyId, firstLectureId]
         );
@@ -250,8 +253,8 @@ export async function runSeed() {
     const swapCount = await client.query('SELECT COUNT(*)::int AS cnt FROM medswap_items;');
     if (swapCount.rows[0].cnt === 0 && anatomyId) {
       await client.query(
-        `INSERT INTO medswap_items (user_id, module_id, title, type, item_condition, description)
-         VALUES ($1, $2, 'Netter Atlas of Human Anatomy', 'Book', 'Like New', 'Hardcover, 7th Edition.');`,
+        `INSERT INTO medswap_items (user_id, module_id, title, type, direction, item_condition, price, location, description)
+         VALUES ($1, $2, 'Netter Atlas of Human Anatomy', 'Books & atlases', 'offering', 'Like New', 4500.00, 'Algiers', 'Hardcover, 7th Edition.');`,
         [adminId, anatomyId]
       );
     }
