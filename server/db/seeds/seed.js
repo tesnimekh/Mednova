@@ -15,109 +15,109 @@ const YEARS = [
   'Résidanat'
 ];
 
-// Format: [yearName, track (nullable), moduleName, icon]
+//[yearName, track (nullable), moduleName, lucideIconKey]
 const MODULES = [
   // 1st Year
-  ['1st Year', null, 'Anatomy', '🫀'],
-  ['1st Year', null, 'Embryology', '👶'],
-  ['1st Year', null, 'Histology', '🔬'],
-  ['1st Year', null, 'Cytology', '🧫'],
-  ['1st Year', null, 'Biochemistry', '🧪'],
-  ['1st Year', null, 'Physiology', '💓'],
-  ['1st Year', null, 'Biophysics', '🩻'],
-  ['1st Year', null, 'Biostatistics', '📊'],
-  ['1st Year', null, 'Chemistry', '⚗️'],
-  ['1st Year', null, 'First Aid', '🚑'],
-  ['1st Year', null, 'SSH', '⏳'],
-  ['1st Year', null, 'Computer Science', '💻'],
-  ['1st Year', null, 'TD/TP Sheets', '📄'],
+  ['1st Year', null, 'Anatomy', 'heart-pulse'],
+  ['1st Year', null, 'Embryology', 'dna'],
+  ['1st Year', null, 'Histology', 'microscope'],
+  ['1st Year', null, 'Cytology', 'circle-dot'],
+  ['1st Year', null, 'Biochemistry', 'test-tube'],
+  ['1st Year', null, 'Physiology', 'activity'],
+  ['1st Year', null, 'Biophysics', 'atom'],
+  ['1st Year', null, 'Biostatistics', 'bar-chart-3'],
+  ['1st Year', null, 'Chemistry', 'flask-conical'],
+  ['1st Year', null, 'First Aid', 'cross'],
+  ['1st Year', null, 'SSH', 'hourglass'],
+  ['1st Year', null, 'Computer Science', 'laptop'],
+  ['1st Year', null, 'TD/TP Sheets', 'file-text'],
   // 2nd Year
-  ['2nd Year', null, 'Génétique', '🧬'],
-  ['2nd Year', null, 'Immunologie', '🛡️'],
-  ['2nd Year', null, 'Unité 1 – Appareil Cardio-Respiratoire', '❤️🫁'],
-  ['2nd Year', null, 'Unité 2 – Appareil Digestif', '🍽️'],
-  ['2nd Year', null, 'Unité 3 – Appareil Urinaire', '💧'],
-  ['2nd Year', null, 'Unité 4 – Appareil Endocrino-Génital', '🦋'],
-  ['2nd Year', null, 'Unité 5 – Appareil Neuro-sensoriel', '🧠'],
+  ['2nd Year', null, 'Génétique', 'dna'],
+  ['2nd Year', null, 'Immunologie', 'shield-plus'],
+  ['2nd Year', null, 'Unité 1 – Appareil Cardio-Respiratoire', 'heart-pulse'],
+  ['2nd Year', null, 'Unité 2 – Appareil Digestif', 'utensils'],
+  ['2nd Year', null, 'Unité 3 – Appareil Urinaire', 'droplets'],
+  ['2nd Year', null, 'Unité 4 – Appareil Endocrino-Génital', 'sparkles'],
+  ['2nd Year', null, 'Unité 5 – Appareil Neuro-sensoriel', 'brain'],
   // 3rd Year
-  ['3rd Year', null, 'Anapath (Anatomie pathologique)', '🔬'],
-  ['3rd Year', null, 'Immuno (Immunologie)', '🛡️'],
-  ['3rd Year', null, 'Microbio (Microbiologie)', '🦠'],
-  ['3rd Year', null, 'Parasito (Parasitologie)', '🪱'],
-  ['3rd Year', null, 'Pharmaco (Pharmacologie)', '💊'],
-  ['3rd Year', null, 'U1 / Cardio-Respiratoire', '🫁'],
-  ['3rd Year', null, 'U2 / Neuro-Sensoriel', '🧠'],
-  ['3rd Year', null, 'U3 / Endocrino-Génital', '🦋'],
-  ['3rd Year', null, 'U4 / Digestif', '🍽️'],
+  ['3rd Year', null, 'Anapath (Anatomie pathologique)', 'microscope'],
+  ['3rd Year', null, 'Immuno (Immunologie)', 'shield-plus'],
+  ['3rd Year', null, 'Microbio (Microbiologie)', 'bug'],
+  ['3rd Year', null, 'Parasito (Parasitologie)', 'biohazard'],
+  ['3rd Year', null, 'Pharmaco (Pharmacologie)', 'pill'],
+  ['3rd Year', null, 'U1 / Cardio-Respiratoire', 'wind'],
+  ['3rd Year', null, 'U2 / Neuro-Sensoriel', 'brain'],
+  ['3rd Year', null, 'U3 / Endocrino-Génital', 'sparkles'],
+  ['3rd Year', null, 'U4 / Digestif', 'utensils'],
   // 4th Year
-  ['4th Year', null, 'GASTROLOGY', '🍽️'],
-  ['4th Year', null, 'PNEUMOLOGY', '🫁'],
-  ['4th Year', null, 'NEUROLOGY', '🧠'],
-  ['4th Year', null, 'CARDIOLOGY', '❤️'],
-  ['4th Year', null, 'INFECTIOLOGY', '🦠'],
-  ['4th Year', null, 'HEMATO-ONCOLOGY', '🩸'],
+  ['4th Year', null, 'GASTROLOGY', 'utensils'],
+  ['4th Year', null, 'PNEUMOLOGY', 'wind'],
+  ['4th Year', null, 'NEUROLOGY', 'brain'],
+  ['4th Year', null, 'CARDIOLOGY', 'heart-pulse'],
+  ['4th Year', null, 'INFECTIOLOGY', 'bug'],
+  ['4th Year', null, 'HEMATO-ONCOLOGY', 'droplet'],
   // 5th Year
-  ['5th Year', null, 'PEDIATRICS', '👶'],
-  ['5th Year', null, 'GYNECOLOGY', '🤰'],
-  ['5th Year', null, 'TRAUMATOLOGY', '🦴'],
-  ['5th Year', null, 'ENDOCRINOLOGY', '🦋'],
-  ['5th Year', null, 'MENTAL HEALTH', '🧠'],
-  ['5th Year', null, 'UROLOGY', '🚻'],
+  ['5th Year', null, 'PEDIATRICS', 'baby'],
+  ['5th Year', null, 'GYNECOLOGY', 'stethoscope'],
+  ['5th Year', null, 'TRAUMATOLOGY', 'bone'],
+  ['5th Year', null, 'ENDOCRINOLOGY', 'sparkles'],
+  ['5th Year', null, 'MENTAL HEALTH', 'brain'],
+  ['5th Year', null, 'UROLOGY', 'droplets'],
   // 6th Year
-  ['6th Year', null, "Médecine d'urgence", '🚑'],
-  ['6th Year', null, 'Médecine du travail', '🏭'],
-  ['6th Year', null, 'Médecine légale', '⚖️'],
-  ['6th Year', null, 'Épidémiologie', '📈'],
-  ['6th Year', null, 'Dermatologie', '🧴'],
-  ['6th Year', null, 'ORL', '👂'],
-  ['6th Year', null, 'Ophtalmologie', '👁️'],
-  ['6th Year', null, 'Maladies systémiques', '🦋'],
+  ['6th Year', null, "Médecine d'urgence", 'siren'],
+  ['6th Year', null, 'Médecine du travail', 'briefcase-medical'],
+  ['6th Year', null, 'Médecine légale', 'scale'],
+  ['6th Year', null, 'Épidémiologie', 'trending-up'],
+  ['6th Year', null, 'Dermatologie', 'scan-face'],
+  ['6th Year', null, 'ORL', 'ear'],
+  ['6th Year', null, 'Ophtalmologie', 'eye'],
+  ['6th Year', null, 'Maladies systémiques', 'shield-alert'],
   // Résidanat - Biologie
-  ['Résidanat', 'Biologie', 'Anatomie pathologique', '🔬'],
-  ['Résidanat', 'Biologie', 'Cytologie', '🧫'],
-  ['Résidanat', 'Biologie', 'Génétique', '🧬'],
-  ['Résidanat', 'Biologie', 'Physiologie rénale', '💧'],
-  ['Résidanat', 'Biologie', 'Biochimie', '🧪'],
-  ['Résidanat', 'Biologie', 'Embryologie', '👶'],
-  ['Résidanat', 'Biologie', 'Appareil cardiovasculaire', '❤️'],
-  ['Résidanat', 'Biologie', 'Physiologie respiratoire', '🫁'],
-  ['Résidanat', 'Biologie', 'Endocrinologie', '🦋'],
-  ['Résidanat', 'Biologie', 'Appareil digestif', '🍽️'],
-  ['Résidanat', 'Biologie', 'Appareil génital', '🚻'],
-  ['Résidanat', 'Biologie', 'Hémobiologie', '🩸'],
-  ['Résidanat', 'Biologie', 'Immunologie', '🛡️'],
-  ['Résidanat', 'Biologie', 'Microbiologie', '🦠'],
-  ['Résidanat', 'Biologie', 'Neurophysiologie', '🧠'],
-  ['Résidanat', 'Biologie', 'Tissus musculaires', '💪'],
-  ['Résidanat', 'Biologie', 'Radiologie', '🩻'],
+  ['Résidanat', 'Biologie', 'Anatomie pathologique', 'microscope'],
+  ['Résidanat', 'Biologie', 'Cytologie', 'circle-dot'],
+  ['Résidanat', 'Biologie', 'Génétique', 'dna'],
+  ['Résidanat', 'Biologie', 'Physiologie rénale', 'droplets'],
+  ['Résidanat', 'Biologie', 'Biochimie', 'test-tube'],
+  ['Résidanat', 'Biologie', 'Embryologie', 'dna'],
+  ['Résidanat', 'Biologie', 'Appareil cardiovasculaire', 'heart-pulse'],
+  ['Résidanat', 'Biologie', 'Physiologie respiratoire', 'wind'],
+  ['Résidanat', 'Biologie', 'Endocrinologie', 'sparkles'],
+  ['Résidanat', 'Biologie', 'Appareil digestif', 'utensils'],
+  ['Résidanat', 'Biologie', 'Appareil génital', 'stethoscope'],
+  ['Résidanat', 'Biologie', 'Hémobiologie', 'droplet'],
+  ['Résidanat', 'Biologie', 'Immunologie', 'shield-plus'],
+  ['Résidanat', 'Biologie', 'Microbiologie', 'bug'],
+  ['Résidanat', 'Biologie', 'Neurophysiologie', 'brain'],
+  ['Résidanat', 'Biologie', 'Tissus musculaires', 'dumbbell'],
+  ['Résidanat', 'Biologie', 'Radiologie', 'scan'],
   // Résidanat - Médecine
-  ['Résidanat', 'Médecine', 'Cardiologie', '❤️'],
-  ['Résidanat', 'Médecine', 'Dermatologie', '🧴'],
-  ['Résidanat', 'Médecine', 'Endocrinologie', '🦋'],
-  ['Résidanat', 'Médecine', 'Gastro-entérologie (Médecine)', '🍽️'],
-  ['Résidanat', 'Médecine', 'Gastro-entérologie (Chirurgie)', '🔪'],
-  ['Résidanat', 'Médecine', 'Hématologie', '🩸'],
-  ['Résidanat', 'Médecine', 'Infectiologie', '🦠'],
-  ['Résidanat', 'Médecine', 'Maladies systémiques', '🦋'],
-  ['Résidanat', 'Médecine', 'Rhumatologie', '🦴'],
-  ['Résidanat', 'Médecine', 'Néphrologie', '💧'],
-  ['Résidanat', 'Médecine', 'Neurologie', '🧠'],
-  ['Résidanat', 'Médecine', 'Pédiatrie', '👶'],
-  ['Résidanat', 'Médecine', 'Pneumologie', '🫁'],
-  ['Résidanat', 'Médecine', 'Psychiatrie', '🧠'],
-  ['Résidanat', 'Médecine', "Médecine d'urgence", '🚑'],
-  ['Résidanat', 'Médecine', 'Thérapeutique', '💊'],
-  ['Résidanat', 'Médecine', 'Médecine légale', '⚖️'],
-  ['Résidanat', 'Médecine', 'Médecine du travail', '🏭'],
-  ['Résidanat', 'Médecine', 'Épidémiologie', '📈'],
+  ['Résidanat', 'Médecine', 'Cardiologie', 'heart-pulse'],
+  ['Résidanat', 'Médecine', 'Dermatologie', 'scan-face'],
+  ['Résidanat', 'Médecine', 'Endocrinologie', 'sparkles'],
+  ['Résidanat', 'Médecine', 'Gastro-entérologie (Médecine)', 'utensils'],
+  ['Résidanat', 'Médecine', 'Gastro-entérologie (Chirurgie)', 'scissors'],
+  ['Résidanat', 'Médecine', 'Hématologie', 'droplet'],
+  ['Résidanat', 'Médecine', 'Infectiologie', 'bug'],
+  ['Résidanat', 'Médecine', 'Maladies systémiques', 'shield-alert'],
+  ['Résidanat', 'Médecine', 'Rhumatologie', 'bone'],
+  ['Résidanat', 'Médecine', 'Néphrologie', 'droplets'],
+  ['Résidanat', 'Médecine', 'Neurologie', 'brain'],
+  ['Résidanat', 'Médecine', 'Pédiatrie', 'baby'],
+  ['Résidanat', 'Médecine', 'Pneumologie', 'wind'],
+  ['Résidanat', 'Médecine', 'Psychiatrie', 'brain'],
+  ['Résidanat', 'Médecine', "Médecine d'urgence", 'siren'],
+  ['Résidanat', 'Médecine', 'Thérapeutique', 'pill'],
+  ['Résidanat', 'Médecine', 'Médecine légale', 'scale'],
+  ['Résidanat', 'Médecine', 'Médecine du travail', 'briefcase-medical'],
+  ['Résidanat', 'Médecine', 'Épidémiologie', 'trending-up'],
   // Résidanat - Chirurgie
-  ['Résidanat', 'Chirurgie', 'CCI', '🏥'],
-  ['Résidanat', 'Chirurgie', 'Gynécologie', '🤰'],
-  ['Résidanat', 'Chirurgie', 'Neurochirurgie', '🧠'],
-  ['Résidanat', 'Chirurgie', 'Ophtalmologie', '👁️'],
-  ['Résidanat', 'Chirurgie', 'ORL', '👂'],
-  ['Résidanat', 'Chirurgie', 'Traumatologie', '🦴'],
-  ['Résidanat', 'Chirurgie', 'Urologie', '🚻']
+  ['Résidanat', 'Chirurgie', 'CCI', 'hospital'],
+  ['Résidanat', 'Chirurgie', 'Gynécologie', 'stethoscope'],
+  ['Résidanat', 'Chirurgie', 'Neurochirurgie', 'brain'],
+  ['Résidanat', 'Chirurgie', 'Ophtalmologie', 'eye'],
+  ['Résidanat', 'Chirurgie', 'ORL', 'ear'],
+  ['Résidanat', 'Chirurgie', 'Traumatologie', 'bone'],
+  ['Résidanat', 'Chirurgie', 'Urologie', 'droplets']
 ];
 
 export async function runSeed() {
@@ -142,17 +142,18 @@ export async function runSeed() {
     const yearsRes = await client.query('SELECT id, name FROM years;');
     const yearMap = new Map(yearsRes.rows.map((r) => [r.name, r.id]));
 
-    // 2. Seed all 92 modules with track support for Résidanat
+    // 2. Seed all 92 modules and update icon keys on existing rows
     for (const [yearName, track, modName, icon] of MODULES) {
       await client.query(
         `INSERT INTO modules (year_id, track, name, icon)
          VALUES ($1, $2, $3, $4)
-         ON CONFLICT (year_id, COALESCE(track, ''), name) DO NOTHING;`,
+         ON CONFLICT (year_id, COALESCE(track, ''), name)
+         DO UPDATE SET icon = EXCLUDED.icon;`,
         [yearMap.get(yearName), track, modName, icon]
       );
     }
 
-    // 3. Seed 1 admin + 2 test student users (email_verified removed in 002)
+    // 3. Seed 1 admin + 2 test student users
     const adminEmail = process.env.ADMIN_EMAIL || 'admin@mednova.local';
     const adminPass = process.env.ADMIN_PASSWORD || 'ChangeMe123!';
     const adminHash = await bcrypt.hash(adminPass, 10);
@@ -170,7 +171,7 @@ export async function runSeed() {
       `INSERT INTO users (name, email, password_hash, year_id, role, status)
        VALUES
          ('Test Student 1', 'student1@mednova.local', $1, $2, 'student', 'approved'),
-         ('Test Student 2', 'student2@mednova.local', $1, $2, 'student', 'pending')
+         ('Test Student 2', 'student2@mednova.local', $1, $2, 'student', 'approved')
        ON CONFLICT (email) DO NOTHING;`,
       [studentHash, firstYearId]
     );
@@ -243,7 +244,7 @@ export async function runSeed() {
       await client.query(
         `INSERT INTO announcements (title, preview, body, category, created_by)
          VALUES
-           ('Welcome to Mednova', 'Platform is live...', 'Explore courses, QCMs, flashcards, and contextual discussion threads.', 'Update', $1),
+           ('Welcome to Mednova', 'Platform is live...', 'Explore courses, QCMs, and contextual discussion threads.', 'Update', $1),
            ('New Anatomy Content', 'Check out the new lectures...', 'Sample 1st Year Anatomy lectures and QCMs are ready.', 'New Content', $1);`,
         [adminId]
       );
